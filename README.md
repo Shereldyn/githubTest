@@ -31,7 +31,6 @@ This tells git who made the change and gives you credit for the work that was do
 
 For now, we can check our settings by running `git config --list` and this will return the configuration options we just set. 
 
-
 basic terminal and git commands so you can start using the tool
 open terminal and type
 - `mkdir git-practice` to create a new folder.
